@@ -3,30 +3,30 @@
 class Sbx < Formula
   desc "Per-branch sandboxes that sleep when nobody is using them"
   homepage "https://github.com/aryanmehrotra/sbx"
-  version "0.17.0"
+  version "0.19.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/aryanmehrotra/sbx/releases/download/v0.17.0/sbx_v0.17.0_darwin_arm64"
-      sha256 "f2e2f4916b0fae6b0ac8f1846c7bd6c77adc9bcc895879f0a8e6d0b50338d634"
+      url "https://github.com/aryanmehrotra/sbx/releases/download/v0.19.0/sbx_v0.19.0_darwin_arm64"
+      sha256 "91dc5996a8792cdd64fa3734ac735b5abddc1857e98b0de5be4b1b414a566b13"
     end
 
     on_intel do
-      url "https://github.com/aryanmehrotra/sbx/releases/download/v0.17.0/sbx_v0.17.0_darwin_amd64"
-      sha256 "2d8c23951e813cb40442b8858f4039c36acf836addfe823004794b8529ced8a3"
+      url "https://github.com/aryanmehrotra/sbx/releases/download/v0.19.0/sbx_v0.19.0_darwin_amd64"
+      sha256 "3b5aa7c4972fda0116e34f0e4f988a2c720a34f20a6e6c1831d1953d31a5cf15"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/aryanmehrotra/sbx/releases/download/v0.17.0/sbx_v0.17.0_linux_arm64"
-      sha256 "911e01e0dc2972ff72b7a034bc8700463568b844351d1fc91f1f389ddfa29ee1"
+      url "https://github.com/aryanmehrotra/sbx/releases/download/v0.19.0/sbx_v0.19.0_linux_arm64"
+      sha256 "1f17f36f63149bffd3d5eed50f64b8a856460785530a643ff0783e55ad42a7fb"
     end
 
     on_intel do
-      url "https://github.com/aryanmehrotra/sbx/releases/download/v0.17.0/sbx_v0.17.0_linux_amd64"
-      sha256 "e00081b4199ae838073d24216467c3bc2db7526a9b1332de6dff6f065725b38a"
+      url "https://github.com/aryanmehrotra/sbx/releases/download/v0.19.0/sbx_v0.19.0_linux_amd64"
+      sha256 "6f12a9a2102709e428e1a4995f7895f0176c313e5f24e2f09966f3de4cf11a53"
     end
   end
 
